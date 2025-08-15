@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Kolur Utsav</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Kolur Utsav</h1>
+      <p class="tag">Community festival web app — Auth & Firestore demo</p>
+    </header>
+
+    <section class="card" id="auth-card">
+      <h2>Sign up / Sign in</h2>
+      <input id="email" placeholder="Email" type="email">
+      <input id="password" placeholder="Password" type="password">
+      <div class="row">
+        <button id="signup">Sign up</button>
+        <button id="signin">Sign in</button>
+      </div>
+      <div class="row small">
+        <button id="googleSignIn">Continue with Google</button>
+        <button id="phoneBtn">Sign in with Phone</button>
+      </div>
+      <div id="phoneSection" class="hidden">
+        <input id="phoneNumber" placeholder="+91xxxxxxxxxx">
+        <div id="recaptcha-container"></div>
+        <button id="sendCode">Send code</button>
+        <input id="verificationCode" placeholder="123456">
+        <button id="verifyCode">Verify code</button>
+      </div>
+      <p id="authMsg" class="muted"></p>
+    </section>
+
+    <section class="card" id="profile-card">
+      <h2>Profile</h2>
+      <div id="profileInfo">Not signed in.</div>
+      <button id="signout" class="hidden">Sign out</button>
+    </section>
+
+    <section class="card" id="firestore-card">
+      <h2>Firestore demo — Messages</h2>
+      <input id="msgInput" placeholder="Write a message...">
+      <button id="sendMsg">Send</button>
+      <div id="messages"></div>
+    </section>
+
+    <footer>
+      <small>Built for Kolur Utsav — demo only. Do not commit server secrets.</small>
+    </footer>
+  </div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
